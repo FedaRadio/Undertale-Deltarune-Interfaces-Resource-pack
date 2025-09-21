@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Paquete_complementario",
+    "name": "§4Undertale/Deltarune interfaces [FEDA]",
+    "uuid": "125bf189-73e9-4377-b470-8f0e4e68eed8",
+    "version": [1, 1, 0],
+    "min_engine_version": [1, 15, 0]
+  },
+  "modules": [
+    {
+      "description": "Paquete_complementario",
+      "type": "resources",
+      "uuid": "6deb0325-528d-4ded-bd64-cbc93ccd8a0e",
+      "version": [1, 1, 0]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "no_containers_text",
+      "name": "No Containers Text",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "containers_text_visible",
+      "name": "Containers Text Visible",
+      "memory_tier": 0
+    }
+  ]
+}
